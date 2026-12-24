@@ -15,7 +15,7 @@ Skills, prompts, tools and guides for working with AI, sorted by what you want t
 
 Each topic shows everything about it in one place, so some things appear more than once.
 
-**Skill** means it's in this repo, ready to [install](#install-a-skill). **Collection**, **Tool** and **Library** are links to other projects. **Prompt** and **Guide** are pages here.
+**Skill** means it's in this repo, ready to [install](#install-a-skill). **Collection** and **Tool** are links to other projects. **Prompt** and **Guide** are pages here.
 
 A ✓ means it's been used for real. The other skills were looked over and scanned for anything harmful, but not tried yet. Linked projects weren't audited.
 
@@ -34,7 +34,6 @@ A ✓ means it's been used for real. The other skills were looked over and scann
 | Make generative art you can adjust | [algorithmic-art](skills/design/algorithmic-art/SKILL.md) | Skill | Uses p5.js |
 | Match the style of a site you like | [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Collection | Copy one `DESIGN.md` into your project |
 | Build a specific web effect, such as glass, particles or scroll scenes | [MengTo/Skills](https://github.com/MengTo/Skills) | Collection | 117 web design skills; take only the one you need |
-| Animate a page with code | [GSAP](https://github.com/greensock/GSAP) | Library | Free, under its own license |
 
 ## Video and motion
 
@@ -51,10 +50,7 @@ A ✓ means it's been used for real. The other skills were looked over and scann
 | Make titles, animated charts or infographics | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | Collection | Five of its skills are already above |
 | Turn a long video into a short one | [MengTo/Skills](https://github.com/MengTo/Skills) | Collection | Many of its video skills are built around its author's own setup |
 | Animate a website or app | [animation-systems](skills/design/animation-systems/SKILL.md) | Skill | |
-| Make videos with React code | [Remotion](https://github.com/remotion-dev/remotion) and [its skills](https://github.com/remotion-dev/skills) | Library | Free for individuals and companies of up to 3 people |
-| Animate maths and diagrams | [Manim](https://github.com/ManimCommunity/manim) | Library | Python |
-| Cut and join video with code | [MoviePy](https://github.com/Zulko/moviepy) | Library | Python |
-| Make music or sound in the browser | [Tone.js](https://github.com/Tonejs/Tone.js) | Library | |
+| Make videos with React code | [Remotion](https://github.com/remotion-dev/remotion) and [its skills](https://github.com/remotion-dev/skills) | Tool | Free for individuals and companies of up to 3 people |
 
 ## 3D
 
@@ -65,10 +61,6 @@ A ✓ means it's been used for real. The other skills were looked over and scann
 | Let an agent control Blender | [Blender MCP](https://github.com/ahujasid/mcp-for-blender) | Tool | |
 | Get better results in Blender | [blender-skills](https://github.com/arjun988/blender-skills) | Collection | 95 skills, but half are 30 lines or shorter |
 | Make a 3D game or world in the browser | [MengTo/Skills](https://github.com/MengTo/Skills) | Collection | About 50 skills each for 3D and games |
-| Use Three.js in React | [React Three Fiber](https://github.com/pmndrs/react-three-fiber) | Library | |
-| Add glow, blur and other camera effects | [Postprocessing](https://github.com/pmndrs/postprocessing) | Library | For Three.js |
-| Reuse ready-made shader code | [LYGIA](https://github.com/patriciogonzalezvivo/lygia) | Library | Commercial use needs a paid license or sponsorship |
-| Add physics | [Rapier](https://github.com/dimforge/rapier) | Library | 2D and 3D |
 
 ## Coding
 
@@ -162,7 +154,7 @@ The Claude desktop app already has its own versions of the first four.
 
 ## Install a skill
 
-You need [Node](https://nodejs.org) and access to this repo. Run this in your project, then pick the skills and the AI tools you want:
+You need [Node](https://nodejs.org). Run this in your project, then pick the skills and the AI tools you want:
 
 ```powershell
 npx skills add madomilov/storAIge
