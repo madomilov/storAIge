@@ -15,6 +15,7 @@ storAIge is a personal collection of skills, prompts, tools and guides for worki
 | `guides/` | How to do something, in any tool |
 | `claude-code/` | Anything that only works in Claude Code |
 | `SOURCES.md`, `licenses/` | Where each copy came from, and its license |
+| `LICENSE` | The license for our own text. It doesn't cover the copied skills. |
 
 The skill topics are `coding`, `design`, `video`, `3d`, `documents`, `planning` and `ai`. Ask before adding a topic.
 

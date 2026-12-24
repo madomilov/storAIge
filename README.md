@@ -174,4 +174,6 @@ Add `-g` to install for all your projects.
 
 Open this repo with any coding agent and give it a link: "add this". It follows the rules in [AGENTS.md](AGENTS.md), which cover what gets in, where it goes and how it's checked.
 
-[SOURCES.md](SOURCES.md) lists where every copied skill came from, and its license.
+## License
+
+The guides, notes and script are under the [MIT license](LICENSE). The copied skills keep their own licenses, and two prompts belong to their authors on X. [SOURCES.md](SOURCES.md) lists where everything came from.
