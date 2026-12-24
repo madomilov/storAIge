@@ -72,7 +72,7 @@ The original link shows the skill at the version we copied. Compare it with the 
 
 ## Other text
 
-- [Claude Code tips](claude-code/tips.md) is a reworded summary of [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) at `939bdaa` (MIT, © 2025-2026 Shayan Rais).
+- [Claude Code tips](claude-code/tips.md) is a reworded summary of [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) at `939bdaa` (MIT, © 2025-2026 Shayan Rais, [text](licenses/claude-code-best-practice.txt)).
 - The [editing taste](prompts/editing-taste.md) prompt and the [open-source rule](prompts/search-open-source-first.md) come from posts on X. Each page links to its author.
 - The guides are our own text and list their sources at the end.
 
@@ -80,4 +80,4 @@ The original link shows the skill at the version we copied. Compare it with the 
 
 - **Skills:** each one keeps its original license, so keep the license text with any copy you share. If you change one of Anthropic's, say so in the file, as Apache 2.0 requires.
 - **The two prompts from X** belong to their authors.
-- **Our own text** has no license yet, so ask before reusing it.
+- **Everything else**, such as the guides, the notes and the check script, is under the [MIT license](LICENSE).
