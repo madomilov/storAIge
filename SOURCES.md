@@ -76,8 +76,8 @@ The original link shows the skill at the version we copied. Compare it with the 
 - The [editing taste](prompts/editing-taste.md) prompt and the [open-source rule](prompts/search-open-source-first.md) come from posts on X. Each page links to its author.
 - The guides are our own text and list their sources at the end.
 
-## Before making this repo public
+## Reusing what's here
 
-- Keep `licenses/`, the license files inside the skills, and this page.
-- Choose a license for our own text. It has none yet, so others couldn't legally reuse it.
-- Apache 2.0 asks you to say so in the file if you change one of Anthropic's skills. That's one more reason not to edit copies.
+- **Skills:** each one keeps its original license, so keep the license text with any copy you share. If you change one of Anthropic's, say so in the file, as Apache 2.0 requires.
+- **The two prompts from X** belong to their authors.
+- **Our own text** has no license yet, so ask before reusing it.
