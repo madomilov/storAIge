@@ -249,6 +249,29 @@ function inspectPage(planned) {
     textEls.filter((el) => parseFloat(getComputedStyle(el).fontSize) < 12.95),
     'Raise to 13px or more, or delete it if nobody would miss it.');
 
+  // Weighted by length, so a few small captions don't count against a page with readable paragraphs.
+  const smallText = textEls.filter((el) => parseFloat(getComputedStyle(el).fontSize) < 15.95);
+  const letterCount = (els) => els.reduce((n, el) => n + ownText(el).length, 0);
+  const smallShare = letterCount(smallText) / (letterCount(textEls) || 1);
+  if (smallShare > 0.5) {
+    add('generic', 'small-main-text', 'Most of the text is smaller than 16px',
+      [`${Math.round(smallShare * 100)}% of the letters on the page`],
+      'Set main text at 16px or more. Keep smaller sizes for captions and notes.');
+  }
+
+  // One repeated word is normal (a "Copy" button). Several usually mean the same list is on the page three times.
+  const places = {};
+  for (const el of textEls) {
+    const t = ownText(el).replace(/\s+/g, ' ');
+    if (!el.closest('td, th, option') && (t.match(/\p{L}/gu) || []).length >= 4) places[t.toLowerCase()] = (places[t.toLowerCase()] || 0) + 1;
+  }
+  const repeats = Object.entries(places).filter(([, n]) => n >= 3);
+  if (repeats.length >= 4) {
+    add('generic', 'repeats', 'The same items shown 3 or more times',
+      repeats.map(([t, n]) => `"${t.slice(0, 40)}" (${n} times)`),
+      'Show each thing once: keep the most useful version, or merge them.');
+  }
+
   const isCaps = (el) => {
     const t = ownText(el);
     const letters = t.replace(/[^\p{L}]/gu, '');
@@ -312,9 +335,9 @@ function inspectPage(planned) {
 
   const pageBg = [document.body, document.documentElement].map((el) => rgba(getComputedStyle(el).backgroundColor)).find((c) => c.a > 0) || { r: 255, g: 255, b: 255, a: 1 };
   const bgHsl = hsl(pageBg);
-  if (bgHsl.l > 0.84 && bgHsl.l < 0.995 && bgHsl.h >= 20 && bgHsl.h <= 65 && bgHsl.s > 0.15 && !isPlanned(pageBg)) {
-    add('generic', 'beige', 'Beige or cream page background', [hex(pageBg)],
-      'Fine if the product calls for it: then write it in DESIGN.md. Otherwise pick a color from the product\'s world.');
+  if (bgHsl.l > 0.84 && bgHsl.l < 0.995 && bgHsl.h >= 20 && bgHsl.h <= 65 && bgHsl.s > 0.15) {
+    add('generic', 'beige', 'Beige or cream page background', [`${hex(pageBg)}${isPlanned(pageBg) ? ' (in DESIGN.md)' : ''}`],
+      'Keep it only if DESIGN.md says why it fits this product and not others. Otherwise pick a color from the product\'s world.');
   }
 
   const family = (el) => getComputedStyle(el).fontFamily.split(',')[0].replace(/["']/g, '').trim();
