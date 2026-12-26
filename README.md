@@ -24,6 +24,7 @@ A ✓ means it's been used for real. The other skills were looked over and scann
 | When you want to... | Use | Type | Good to know |
 |---|---|---|---|
 | Give a page a look of its own, or fix one that looks AI-made | ✓ [art-director](skills/design/art-director/SKILL.md) | Skill | Used with Gemini 4 Neon. Its page checker needs Node 22+ and Chrome or Edge |
+| Use art-director in an app that can't install skills | [Art-director prompt](prompts/art-director.md) | Prompt | The app must be able to open links |
 | Design or rewrite a landing page | [landing-page](skills/design/landing-page/SKILL.md) | Skill | Covers the text too |
 | Add tasteful animation to a site or app | [animation-systems](skills/design/animation-systems/SKILL.md) | Skill | |
 | Put an interactive 3D scene on a page | [threejs](skills/3d/threejs/SKILL.md) | Skill | |

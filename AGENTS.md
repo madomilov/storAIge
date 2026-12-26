@@ -44,7 +44,7 @@ If it doesn't make it, say why in one or two sentences and change nothing.
 ## Our own skills
 
 - **These can be edited.** They're listed under "Our own skills" in `SOURCES.md`, with credit for any ideas they use.
-- **Links must match the folder.** If a skill links to its own files on GitHub, update those links when it moves.
+- **Links must match the folder.** If a skill links to its own files on GitHub, update those links when it moves. Do the same for any prompt that links to it.
 
 ## Keeping it clean
 
