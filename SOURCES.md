@@ -1,19 +1,19 @@
 # Sources and licenses
 
-The 50 skills in `skills/` are unchanged copies, downloaded on 24 December 2026. Each file matches the version below exactly.
+48 of the 49 skills in `skills/` are unchanged copies, downloaded on 24 December 2026. Each file matches the version below exactly. The other one is [our own](#our-own-skills).
 
 ## Versions
 
 | Source | Version | Skills | License | License text |
 |---|---|---|---|---|
 | [mattpocock/skills](https://github.com/mattpocock/skills) | [`688f28b`](https://github.com/mattpocock/skills/tree/688f28b1fffc493a91d0d92f4a41ec1a8a853194) | 27 | MIT, © 2026 Matt Pocock | [text](licenses/mattpocock-skills.txt) |
-| [anthropics/skills](https://github.com/anthropics/skills) | [`719bc4d`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070) | 11 | Apache 2.0, © 2026 Anthropic, PBC | `LICENSE.txt` in each skill, and [third-party notices](licenses/anthropics-third-party-notices.md) |
+| [anthropics/skills](https://github.com/anthropics/skills) | [`719bc4d`](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070) | 10 | Apache 2.0, © 2026 Anthropic, PBC | `LICENSE.txt` in each skill, and [third-party notices](licenses/anthropics-third-party-notices.md) |
 | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | [`eaa7341`](https://github.com/iart-ai/motion-skills/tree/eaa73411fc299ef205c89ada88f0d74f018378d1) | 5 | MIT, © 2026 iart.ai | [text](licenses/iart-ai-motion-skills.txt) |
-| [MengTo/Skills](https://github.com/MengTo/Skills) | [`e822e1e`](https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8) | 4 | MIT, © 2026 Meng To | [text](licenses/mengto-skills.txt) |
+| [MengTo/Skills](https://github.com/MengTo/Skills) | [`e822e1e`](https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8) | 3 | MIT, © 2026 Meng To | [text](licenses/mengto-skills.txt) |
 | [obra/superpowers](https://github.com/obra/superpowers) | [`522986d`](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195) | 2 | MIT, © 2025 Jesse Vincent | [text](licenses/superpowers.txt) |
 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | [`3f7836b`](https://github.com/Leonxlnx/cinetic/tree/3f7836b6b7b49f09c4b9768d8930b1ca8004164b) | 1 | MIT, © 2026 Leonxlnx | `LICENSE.txt` in the skill |
 
-## Where each skill came from
+## Where each copied skill came from
 
 The original link shows the skill at the version we copied. Compare it with the latest one before you update.
 
@@ -49,7 +49,6 @@ The original link shows the skill at the version we copied. Compare it with the 
 | [algorithmic-art](skills/design/algorithmic-art/) | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/algorithmic-art) |
 | [canvas-design](skills/design/canvas-design/) | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/canvas-design) |
 | [docx](skills/documents/docx/) | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/docx) |
-| [frontend-design](skills/design/frontend-design/) | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design) |
 | [mcp-builder](skills/ai/mcp-builder/) | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder) |
 | [pdf](skills/documents/pdf/) | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/pdf) |
 | [pptx](skills/documents/pptx/) | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/pptx) |
@@ -64,11 +63,14 @@ The original link shows the skill at the version we copied. Compare it with the 
 | [talking-head-b-roll](skills/video/talking-head-b-roll/) | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills/tree/eaa73411fc299ef205c89ada88f0d74f018378d1/skills/talking-head-b-roll) |
 | [animation-systems](skills/design/animation-systems/) | [MengTo/Skills](https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/web-design/animation-systems) |
 | [landing-page](skills/design/landing-page/) | [MengTo/Skills](https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/web-design/landing-page) |
-| [no-ai-design-slop](skills/design/no-ai-design-slop/) | [MengTo/Skills](https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/ui/no-ai-design-slop) |
 | [threejs](skills/3d/threejs/) | [MengTo/Skills](https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/web-design/threejs) |
 | [receiving-code-review](skills/coding/receiving-code-review/) | [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review) |
 | [verification-before-completion](skills/coding/verification-before-completion/) | [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion) |
 | [cinetic-studio](skills/video/cinetic-studio/) | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic/tree/3f7836b6b7b49f09c4b9768d8930b1ca8004164b/skills/cinetic-studio) |
+
+## Our own skills
+
+- [art-director](skills/design/art-director/) was written from scratch and is under the [MIT license](LICENSE). It takes ideas from Google's `gemini-frontend-design` (Apache 2.0), `unslop` by Damir Sokolovsky (CC BY 4.0), and X posts by MotionViz, wluha and DesignArena.
 
 ## Other text
 
@@ -78,6 +80,6 @@ The original link shows the skill at the version we copied. Compare it with the 
 
 ## Reusing what's here
 
-- **Skills:** each one keeps its original license, so keep the license text with any copy you share. If you change one of Anthropic's, say so in the file, as Apache 2.0 requires.
+- **Copied skills:** each one keeps its original license, so keep the license text with any copy you share. If you change one of Anthropic's, say so in the file, as Apache 2.0 requires.
 - **The two prompts from X** belong to their authors.
-- **Everything else**, such as the guides, the notes and the check script, is under the [MIT license](LICENSE).
+- **Everything else**, such as our own skills, the guides, the notes and the check script, is under the [MIT license](LICENSE).
