@@ -52,7 +52,7 @@ Don't invent reviews, statistics, customer logos or menu items. If the page need
 
 If this skill is installed, the script is in its folder, at `scripts/check.mjs`. If you're reading this from a link, save the script to a temporary folder outside the project:
 
-https://raw.githubusercontent.com/madomilov/storAIge/main/testing/art-director/scripts/check.mjs
+https://raw.githubusercontent.com/madomilov/storAIge/main/skills/design/art-director/scripts/check.mjs
 
 It's one readable file with no dependencies. It opens the page in a separate, temporary browser profile, and writes only the screenshots. Read it before running it, as with any script from the web. Then:
 

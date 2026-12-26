@@ -1,6 +1,6 @@
 # storAIge
 
-Skills, prompts, tools and guides for working with AI, sorted by what you want to do. The 50 skills here are ready to install, and they work with Claude Code, Codex, Cursor and other coding agents.
+Skills, prompts, tools and guides for working with AI, sorted by what you want to do. The 49 skills here are ready to install, and they work with Claude Code, Codex, Cursor and other coding agents.
 
 ## What are you working on?
 
@@ -23,8 +23,7 @@ A ✓ means it's been used for real. The other skills were looked over and scann
 
 | When you want to... | Use | Type | Good to know |
 |---|---|---|---|
-| Give a page a look of its own | [frontend-design](skills/design/frontend-design/SKILL.md) | Skill | |
-| Avoid or remove the generic AI look | [no-ai-design-slop](skills/design/no-ai-design-slop/SKILL.md) | Skill | |
+| Give a page a look of its own, or fix one that looks AI-made | ✓ [art-director](skills/design/art-director/SKILL.md) | Skill | Used with Gemini 4 Neon. Its page checker needs Node 22+ and Chrome or Edge |
 | Design or rewrite a landing page | [landing-page](skills/design/landing-page/SKILL.md) | Skill | Covers the text too |
 | Add tasteful animation to a site or app | [animation-systems](skills/design/animation-systems/SKILL.md) | Skill | |
 | Put an interactive 3D scene on a page | [threejs](skills/3d/threejs/SKILL.md) | Skill | |
@@ -168,7 +167,7 @@ npx skills add madomilov/storAIge --skill grill-me grilling
 
 Add `-g` to install for all your projects.
 
-**Install a few, not all 50.** An agent reads the description of every installed skill, so too many make it worse at choosing the right one.
+**Install a few, not all 49.** An agent reads the description of every installed skill, so too many make it worse at choosing the right one.
 
 ## Add something
 
@@ -176,4 +175,4 @@ Open this repo with any coding agent and give it a link: "add this". It follows 
 
 ## License
 
-The guides, notes and script are under the [MIT license](LICENSE). The copied skills keep their own licenses, and two prompts belong to their authors on X. [SOURCES.md](SOURCES.md) lists where everything came from.
+The guides, notes, scripts and our own skills are under the [MIT license](LICENSE). The copied skills keep their own licenses, and two prompts belong to their authors on X. [SOURCES.md](SOURCES.md) lists where everything came from.

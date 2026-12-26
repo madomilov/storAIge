@@ -9,7 +9,7 @@ storAIge is a personal collection of skills, prompts, tools and guides for worki
 | Folder | What's in it |
 |---|---|
 | `README.md` | The catalogue. Everything is listed here, by topic. |
-| `skills/<topic>/<name>/` | Copied skills, ready to install |
+| `skills/<topic>/<name>/` | Skills, ready to install. Most are copied, some are our own. |
 | `prompts/` | Text to copy and paste |
 | `tools/` | Notes on programs and on collections in other repos |
 | `guides/` | How to do something, in any tool |
@@ -40,6 +40,11 @@ If it doesn't make it, say why in one or two sentences and change nothing.
 
 - **Never edit them.** To change one, make a new skill with a new name, and say in `SOURCES.md` what it's based on.
 - **Update only when asked.** Show the owner what changed before replacing anything, then update the version in `SOURCES.md`.
+
+## Our own skills
+
+- **These can be edited.** They're listed under "Our own skills" in `SOURCES.md`, with credit for any ideas they use.
+- **Links must match the folder.** If a skill links to its own files on GitHub, update those links when it moves.
 
 ## Keeping it clean
 
